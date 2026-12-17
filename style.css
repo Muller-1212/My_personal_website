@@ -1,0 +1,655 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* HEADER */
+header {
+    background-color: rgb(6, 19, 41);
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 27px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo-m {
+    color: rgb(22, 130, 255);
+    font-size: 40px;
+    margin-right: 8px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: rgb(22, 130, 255);
+    border-radius: 20px;
+}
+
+.right-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mode-btn {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 18px;
+}
+
+.contact-btn {
+    background-color: rgb(22, 130, 255);
+    color: white;
+    padding: 13px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* HOME SECTION */
+#home {
+    background-color: rgb(2, 14, 36);
+    color: white;
+    padding: 60px 5%;
+    min-height: 530px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.home-text {
+    width: 55%;
+}
+
+.welcome {
+    display: inline-block;
+    background-color: rgb(16, 43, 77);
+    padding: 10px 18px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.home-text h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.home-text h1 span {
+    color: rgb(22, 130, 255);
+}
+
+.home-text h2 {
+    font-size: 27px;
+    color: rgb(189, 200, 220);
+    margin-bottom: 20px;
+}
+
+.home-text p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: rgb(189, 200, 220);
+    margin-bottom: 25px;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.main-btn {
+    background-color: rgb(22, 130, 255);
+    color: white;
+    padding: 14px 23px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.other-btn {
+    border: 1px solid white;
+    color: white;
+    padding: 14px 23px;
+    border-radius: 25px;
+}
+
+.main-btn:hover {
+    background-color: rgb(7, 89, 223);
+}
+
+.other-btn:hover {
+    background-color: white;
+    color: rgb(6, 19, 41);
+}
+
+/* SOCIAL LINKS */
+.social {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social a {
+    width: 42px;
+    height: 42px;
+    background-color: rgb(20, 43, 73);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.social a:hover {
+    background-color: rgb(22, 130, 255);
+}
+
+/* PROFILE IMAGE */
+.my-photo {
+    width: 40%;
+    text-align: center;
+}
+
+.my-photo img {
+    width: 100%;
+    max-width: 400px;
+    height: 420px;
+    object-fit: cover;
+    object-position: center top;
+    border: 5px solid rgb(22, 130, 255);
+    border-radius: 20px;
+}
+
+/* ABOUT SECTION */
+.about {
+    background-color: rgb(2, 11, 26);
+    color: white;
+    padding: 55px 5%;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.about-img {
+    width: 30%;
+}
+
+.about-img img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-text {
+    width: 40%;
+}
+
+.about-text h2,
+.skills h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.about-text h2 span,
+.skills h2 span {
+    color: rgb(22, 130, 255);
+}
+
+.about-text p {
+    color: rgb(189, 200, 220);
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.learn-btn {
+    display: inline-block;
+    background-color: rgb(22, 130, 255);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+}
+
+/* SKILLS */
+.skills {
+    width: 30%;
+    border-left: 1px solid rgb(41, 71, 109);
+    padding-left: 25px;
+}
+
+.skill-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.skill {
+    background-color: rgb(16, 35, 62);
+    padding: 15px 5px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.skill:hover {
+    background-color: rgb(22, 68, 119);
+}
+
+.skill-name {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.skill p {
+    color: white;
+    font-size: 13px;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 65px 7%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.heading h2 span {
+    color: rgb(22, 130, 255);
+}
+
+.heading p {
+    color: rgb(119, 119, 119);
+    line-height: 1.6;
+}
+
+/* PROJECTS AND CARDS */
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: rgb(9, 24, 43);
+    color: white;
+    padding: 25px;
+    border: 1px solid rgb(38, 59, 87);
+    border-radius: 12px;
+}
+
+.card:hover {
+    border-color: rgb(22, 130, 255);
+}
+
+.card h3 {
+    color: rgb(59, 156, 255);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: rgb(189, 200, 220);
+    line-height: 1.7;
+}
+
+/* EDUCATION */
+.edu-card {
+    max-width: 650px;
+    margin: auto;
+    border-left: 4px solid rgb(22, 130, 255);
+}
+
+.edu-card h3 {
+    color: rgb(59, 156, 255);
+    margin-bottom: 15px;
+}
+
+.edu-card p {
+    margin-bottom: 12px;
+}
+
+/* CONTACT */
+#contact {
+    background-color: rgb(6, 19, 41);
+    color: white;
+}
+
+#contact .heading p {
+    color: rgb(189, 200, 220);
+}
+
+.contact-box {
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact-info {
+    text-align: center;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: rgb(16, 35, 62);
+    color: white;
+    border: 1px solid rgb(41, 71, 109);
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: rgb(22, 130, 255);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: rgb(189, 200, 220);
+}
+
+textarea {
+    height: 160px;
+    resize: vertical;
+}
+
+form button {
+    background-color: rgb(22, 130, 255);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: rgb(7, 89, 223);
+}
+
+/* FORM STATUS */
+.status {
+    margin-top: 15px;
+    text-align: center;
+    padding: 12px;
+}
+
+.status.success {
+    color: rgb(0, 230, 160);
+}
+
+.status.error {
+    color: rgb(255, 85, 85);
+}
+
+/* FOOTER */
+footer {
+    background-color: rgb(2, 9, 22);
+    color: rgb(189, 200, 220);
+    text-align: center;
+    padding: 25px;
+}
+
+/* LIGHT MODE */
+body.light {
+    background-color: rgb(241, 245, 251);
+    color: rgb(23, 32, 51);
+}
+
+body.light header {
+    background-color: rgb(220, 232, 247);
+}
+
+body.light .logo {
+    color: rgb(20, 33, 58);
+}
+
+body.light nav a {
+    color: rgb(20, 33, 58);
+}
+
+body.light .mode-btn {
+    color: rgb(20, 33, 58);
+    border-color: rgb(20, 33, 58);
+}
+
+body.light #home {
+    background-color: rgb(220, 236, 255);
+    color: rgb(20, 33, 58);
+}
+
+body.light .home-text h2,
+body.light .home-text p {
+    color: rgb(65, 81, 106);
+}
+
+body.light .other-btn {
+    color: rgb(20, 33, 58);
+    border-color: rgb(20, 33, 58);
+}
+
+body.light .about {
+    background-color: rgb(229, 237, 248);
+    color: rgb(23, 32, 51);
+}
+
+body.light .about-text p {
+    color: rgb(65, 81, 106);
+}
+
+body.light .skills {
+    border-color: rgb(168, 191, 220);
+}
+
+body.light .skill {
+    background-color: white;
+}
+
+body.light .skill p {
+    color: rgb(23, 32, 51);
+}
+
+body.light .card {
+    background-color: white;
+    color: rgb(23, 32, 51);
+    border-color: rgb(213, 223, 237);
+}
+
+body.light .card p {
+    color: rgb(82, 96, 120);
+}
+
+body.light .heading p {
+    color: rgb(82, 96, 120);
+}
+
+body.light #contact {
+    background-color: rgb(231, 239, 250);
+    color: rgb(23, 32, 51);
+}
+
+body.light #contact .heading p {
+    color: rgb(82, 96, 120);
+}
+
+body.light .contact-info {
+    color: rgb(23, 32, 51);
+}
+
+body.light input,
+body.light textarea {
+    background-color: white;
+    color: rgb(23, 32, 51);
+}
+
+body.light footer {
+    background-color: rgb(220, 232, 247);
+    color: rgb(23, 32, 51);
+}
+
+/* TABLET RESPONSIVE */
+@media (max-width: 900px) {
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-text {
+        width: 100%;
+    }
+
+    .home-buttons,
+    .social {
+        justify-content: center;
+    }
+
+    .my-photo {
+        width: 70%;
+    }
+
+    .about {
+        flex-wrap: wrap;
+    }
+
+    .about-img,
+    .about-text,
+    .skills {
+        width: 100%;
+    }
+
+    .skills {
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .card-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .right-menu {
+        justify-content: center;
+    }
+
+    .home-text h1 {
+        font-size: 38px;
+    }
+
+    .home-text h2 {
+        font-size: 22px;
+    }
+
+    .home-text p {
+        font-size: 15px;
+    }
+
+    .my-photo {
+        width: 100%;
+    }
+
+    .my-photo img {
+        height: 330px;
+    }
+
+    .about {
+        padding: 35px 5%;
+    }
+
+    .card-list {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .heading h2 {
+        font-size: 28px;
+    }
+}
